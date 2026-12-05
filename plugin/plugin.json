@@ -5,6 +5,6 @@
   "min": "7.0.0",
   "support": "https://forums.unraid.net/topic/136889-plugin-tailscale/",
   "launch": "Settings/Tailscale",
-  "tailscaleVersion": "tailscale_1.106.3_amd64",
-  "tailscaleSHA256": "ac5448a454988d2463aca4676ba90a930d4c810169c1fd691c20c046692435e2"
+  "tailscaleVersion": "tailscale_1.106.4_amd64",
+  "tailscaleSHA256": "b2ed0c7b6109669d690ceef57e9112a0fc24f45c5cafacdc2ae999a91d1050f1"
 }
